@@ -7,7 +7,7 @@ Founder of [Revamind](https://revamind.com) · [aaronchanda.com](https://aaronch
 
 ### Before
 - **Movarro** (co-founder): real-time AI sales-call copilot. Desktop overlay giving live guidance during calls with sub-second response time. React frontend, LLM backend.
-- **Alterbrain** (co-founder, technical lead): local RAG automation for Swedish law firms, built in n8n. 11 law-firm pilots.
+- **Alterbrain** (project lead): local RAG automation for Swedish law firms, built in n8n. 11 law-firm pilots.
 - **Stryda** (frontend developer): internal BI dashboards in React, TypeScript, React Query and Tailwind.
 - **Recent hackathons**: Hack-Nation Stockholm 2026, 1st place, team of 4.
 
