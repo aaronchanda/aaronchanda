@@ -1,7 +1,6 @@
 ## Aaron Chanda
 
-Founder of [Revamind](https://revamind.com). We help UK specialist recruitment firms win roles before they're advertised.
-Stockholm · [aaronchanda.com](https://aaronchanda.com) · [LinkedIn](https://www.linkedin.com/in/aaronchanda/)
+Founder of [Revamind](https://revamind.com) · [aaronchanda.com](https://aaronchanda.com) · [LinkedIn](https://www.linkedin.com/in/aaronchanda/) · Stockholm
 
 ### Now
 - **Revamind**: helping UK specialist recruitment firms win roles before they're advertised. Tracks companies in a niche showing signals they'll hire soon, and flags people in the agency's network who've moved into hiring roles.
