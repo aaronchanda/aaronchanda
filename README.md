@@ -1,18 +1,19 @@
 ## Aaron Chanda
-**Founder & AI Systems Engineer** • [aaronchanda.com](https://aaronchanda.com) • [LinkedIn](https://linkedin.com/in/aaronchanda)
 
-Architecting real-time B2B AI applications, agentic workflows, and scalable enterprise React infrastructure.
+Founder of [Revamind](https://revamind.com). We help UK specialist recruitment firms win roles before they're advertised.
+Stockholm · [aaronchanda.com](https://aaronchanda.com) · [LinkedIn](https://www.linkedin.com/in/aaronchanda/)
 
-### Current Engineering Focus
-*   **Revamind:** Leading product architecture and GTM for a B2B AI venture automating highly qualified candidate sourcing/screening.
-*   **Open Source R&D:** Currently engineering standalone AI applications and infrastructure components (public repos deploying shortly).
+### Now
+- **Revamind**: helping UK specialist recruitment firms win roles before they're advertised. Tracks companies in a niche showing signals they'll hire soon, and flags people in the agency's network who've moved into hiring roles.
 
-### Commercial Track Record
-*   **Movarro (Co-Founder):** Engineered a real-time sales coaching AI desktop app with sub-1s latency. Integrated React frontends with fine-tuned LLM backends trained on specialized B2B sales data.
-*   **Alterbrain (Technical Lead):** Developed applied legal-tech RAG workflows and closed formal B2B client pilots while navigating enterprise compliance standards.
-*   **Stryda (Frontend Developer):** Accelerated BI workflow efficiency by building internal dashboards with React.js, TypeScript, React Query, and Tailwind CSS.
+### Before
+- **Movarro** (co-founder): real-time AI sales-call copilot. Desktop overlay giving live guidance during calls with sub-second response time. React frontend, LLM backend.
+- **Alterbrain** (co-founder, technical lead): local RAG automation for Swedish law firms, built in n8n. 11 law-firm pilots.
+- **Stryda** (frontend developer): internal BI dashboards in React, TypeScript, React Query and Tailwind.
+- **Recent hackathons**: Hack-Nation Stockholm 2026, 1st place, team of 4.
 
-### Core Stack & Pedigree
-*   **Architecture & Data:** RAG Architecture (vector-based databases), LLM Tooling, Agentic Workflows, n8n, Make.com.
-*   **Client-Side:** React.js, TypeScript, Tailwind CSS.
-*   **Foundation:** M.Sc. Industrial Engineering and Management, KTH Royal Institute of Technology.
+### Stack
+TypeScript · React · Tailwind · LLM APIs · RAG / vector DBs · agent workflows · n8n · Make
+
+### Education
+M.Sc. Industrial Engineering & Management, KTH Royal Institute of Technology (ongoing)
