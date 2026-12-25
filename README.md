@@ -1,6 +1,6 @@
 ## Aaron Chanda
 
-Founder of [Revamind](https://revamind.com) · [aaronchanda.com](https://aaronchanda.com) · [LinkedIn](https://www.linkedin.com/in/aaronchanda/) · Stockholm
+Founder @ [Revamind](https://revamind.com) · [aaronchanda.com](https://aaronchanda.com) · [LinkedIn](https://www.linkedin.com/in/aaronchanda/) · Stockholm
 
 ### Now
 - **Revamind**: booking qualified calls with hiring managers before roles are advertised, for UK specialist recruitment firms.
