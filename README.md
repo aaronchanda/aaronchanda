@@ -3,7 +3,7 @@
 Founder of [Revamind](https://revamind.com) · [aaronchanda.com](https://aaronchanda.com) · [LinkedIn](https://www.linkedin.com/in/aaronchanda/) · Stockholm
 
 ### Now
-- **Revamind**: helping UK specialist recruitment firms win roles before they're advertised. Tracks companies in a niche showing signals they'll hire soon, and flags people in the agency's network who've moved into hiring roles.
+- **Revamind**: booking qualified calls with hiring managers before roles are advertised, for UK specialist recruitment firms.
 
 ### Before
 - **Movarro** (co-founder): real-time AI sales-call copilot. Desktop overlay giving live guidance during calls with sub-second response time. React frontend, LLM backend. 110+ users, 6 b2b clients.
